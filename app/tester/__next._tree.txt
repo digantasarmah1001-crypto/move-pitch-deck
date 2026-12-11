@@ -1,4 +1,4 @@
-:HL["/move-pitch-deck/app/_next/static/chunks/0sg5nngv238fy.css","style"]
+:HL["/move-pitch-deck/app/_next/static/chunks/1jvn6i2fk0rph.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"tester","h":96,"c":"$Q2"}]]
-0:{"b":"N4mDs72zjFlMe6yvDZ48T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"kfMLstB4XI2MBDGveVUgX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
