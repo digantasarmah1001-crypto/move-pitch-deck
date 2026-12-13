@@ -1,3 +1,3 @@
-:HL["/move-pitch-deck/app/_next/static/chunks/1jvn6i2fk0rph.css","style"]
+:HL["/move-pitch-deck/app/_next/static/chunks/1o7hgk3uhkj5k.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"kfMLstB4XI2MBDGveVUgX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gPs-HrN3hOLOwXE8xBGDJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
