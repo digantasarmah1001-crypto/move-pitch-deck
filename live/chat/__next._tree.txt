@@ -1,5 +1,5 @@
-:HL["/move-pitch-deck/live/_next/static/chunks/14-hbcvs04x71.css","style"]
+:HL["/move-pitch-deck/live/_next/static/chunks/2344c4kpsn2ho.css","style"]
 :HL["/move-pitch-deck/live/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"chat","h":96,"c":"$Q2"}]]
-0:{"b":"lsqA1rnL5eREoLodONWas","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rPYZ52Rum1BDqKw1NibKq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
