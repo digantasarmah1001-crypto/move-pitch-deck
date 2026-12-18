@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,80186,a=>{a.v(b=>Promise.all(["static/chunks/0n8kzvw2z_6as.css","static/chunks/1_m3hybyu_52m.js"].map(b=>a.l(b))).then(()=>b(56873)))}]);
